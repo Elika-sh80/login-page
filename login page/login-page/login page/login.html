@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+                  
+    <style>
+        main {
+            background-color: #fff;
+            display: flex;
+            flex: 1;
+
+        }
+
+        #leftsection {
+            margin: 60px auto;
+            width: 400px;
+        }
+
+
+        header>h1,
+        p {
+            text-align: start;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1 {
+            font-size: 24px; 
+        }
+        p{
+            font-size: 14px;
+        }
+
+        form {
+            max-width: 800px;
+
+            display: block;
+            margin: auto;
+        }
+        label{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        label,
+        input {
+            display: block;
+            padding: 15px;
+        }
+
+        input.inp {
+            width: 100%;
+            border: 1px solid rgb(219, 215, 215);
+                                                
+        }
+
+        #cta {
+            width: 108%;
+            margin-top: 35px;
+            border: none;
+            background-color: rgb(109, 57, 177);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            color: white;
+            cursor: pointer;
+        }
+
+        #cta:hover {
+            background-color: rgb(109, 57, 177, 0.95);
+        }
+        .divicon{
+            position: relative;
+        }
+        .divicon img{
+            position: absolute;
+            left: 125px;
+            top: 29%;
+            width: 20px;
+        }
+        #googleinput{
+            width: 108%;
+            margin-top: 30px;
+            background-color: #fff;
+            border: 1px solid rgb(219, 215, 215);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+                             
+        }
+         #googleinput:hover{
+            background-color: rgba(243, 240, 240, 0.364);
+         }
+        
+        div {
+            margin-top: 20px;
+        }
+
+        div a {
+            display: inline;
+            text-decoration: none;
+        }
+
+        #rightsection img {
+            height: 718px;
+            width: 750px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <section id="leftsection">
+            <header>
+                <h1>Welcome back</h1>
+                <p>create a free account</p>
+            </header>
+
+
+            <form action="#">
+                <label for="email">Email address:</label>
+                <input class="inp" type="text" name="email" placeholder="Email address">
+
+                <label for="psw">Password:</label>
+                <input class="inp" type="text" name="psw" placeholder="Password">
+
+                <label for="repeat">Repeat Password:</label>
+                <input class="inp" type="text" name="repeat" placeholder="Repeat Password">
+
+                <input id="cta" type="submit" value="Sign up">
+
+                <div class="divicon">
+                    <img id="icon" src="img/google.png" alt="icon">
+                    <input id="googleinput" type="submit" value="Sign in with Google">
+                </div>
+                
+
+                <div>
+                    <p>
+                        already have an account?<a href="#">sign in</a>
+                    </p>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <section id="rightsection">
+            <img src="img/signup-page-example-bootstrap-helpdesk.png - Copy - Copy.jpg" alt="">
+        </section>
+    </main>
+</body>
+
+</html>
